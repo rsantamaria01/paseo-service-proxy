@@ -1,0 +1,19 @@
+{
+  "name": "paseo-service-proxy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Paseo plugin: automatic workspace service URLs on your own domain",
+  "license": "MIT",
+  "type": "module",
+  "files": ["paseo-plugin.json", "OVERVIEW.md", "README.md", "LICENSE", "index.server.ts", "server/"],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types test/*.test.ts"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.19.2",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}
